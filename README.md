@@ -1,1 +1,3 @@
-# my_claude_code_docs
+# About this repo:
+
+Personal study notes in my own words; not a copy of the docs.
